@@ -1,0 +1,8 @@
+# This file will contain the project dependencies.
+pyaudio
+openai-whisper
+argostranslate
+piper-tts
+numpy
+sounddevice
+scipy
